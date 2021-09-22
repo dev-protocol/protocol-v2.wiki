@@ -77,6 +77,44 @@ Summary
 =======
 > Total deployments:   1
 > Final cost:          0.0004352195444 ETH
+
+
+Starting migrations...
+======================
+> Network name:    'arbitrum_testnet'
+> Network id:      421611
+> Block gas limit: 57594684 (0x36ed33c)
+
+
+1_initial_deploy.js
+===================
+
+   Deploying 'AddressRegistry'
+   ---------------------------
+   > transaction hash:    0x92ed5e6533142d25d4548326ea3ae2bdca2535d6aeecbb6b306ac0b000ae5853
+   > Blocks: 3            Seconds: 5
+   > contract address:    0xcbc698ed514dF6e54932a22515d6D0C27E4DA091
+   > block number:        4745267
+   > block timestamp:     1632296800
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.4983923424384
+   > gas used:            16412943 (0xfa710f)
+   > gas price:           0.0202 gwei
+   > value sent:          0 ETH
+   > total cost:          0.0003315414486 ETH
+
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:     0.0003315414486 ETH
+
+
+Summary
+=======
+> Total deployments:   1
+> Final cost:          0.0003315414486 ETH
+
+
+- Blocks: 0            Seconds: 0
 ```
 
 
