@@ -1,3 +1,4 @@
+```
    Deploying 'AddressRegistry'
    ---------------------------
    > transaction hash:    0xc5c9c33d2b638ec6ab0b853d344805d851e45151d4b78e1a0469199841bb6e7c
@@ -76,3 +77,4 @@ Summary
 =======
 > Total deployments:   1
 > Final cost:          0.0004352195444 ETH
+```
