@@ -78,3 +78,133 @@ Summary
 > Total deployments:   1
 > Final cost:          0.0004352195444 ETH
 ```
+
+
+```
+Starting migrations...
+======================
+> Network name:    'arbitrum_testnet'
+> Network id:      421611
+> Block gas limit: 56576415 (0x35f499f)
+
+
+1_initial_deploy.js
+===================
+
+   Deploying 'Dev'
+   ---------------
+   > transaction hash:    0xe1bf9b1801eee3e9a51bf5e79c609da72e0cbd6345a2ef6e20633137b97a65c6
+   > Blocks: 6            Seconds: 9
+   > contract address:    0x42F68A959618e2047201b5A0cFeb30EBEe6875DC
+   > block number:        4743763
+   > block timestamp:     1632293489
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.4987325906829
+   > gas used:            71323458 (0x4404f42)
+   > gas price:           0.0202 gwei
+   > value sent:          0 ETH
+   > total cost:          0.0014407338516 ETH
+
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:     0.0014407338516 ETH
+
+
+Summary
+=======
+> Total deployments:   1
+> Final cost:          0.0014407338516 ETH
+
+
+- Blocks: 0            Seconds: 0
+
+truffle(arbitrum_testnet)> migrate
+
+Compiling your contracts...
+===========================
+> Everything is up to date, there is nothing to compile.
+
+
+
+Starting migrations...
+======================
+> Network name:    'arbitrum_testnet'
+> Network id:      421611
+> Block gas limit: 56873156 (0x363d0c4)
+
+
+1_initial_deploy.js
+===================
+
+   Replacing 'Admin'
+   -----------------
+   > transaction hash:    0xf018843de478e6091ca56f0d900d7787eb6daad62f6fbb69b32371a9d5fcfdf9
+   > Blocks: 0            Seconds: 0
+   > contract address:    0xD6D07f1c048bDF2B3d5d9B6c25eD1FC5348D0A70
+   > block number:        4743782
+   > block timestamp:     1632293489
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.4986889611574
+   > gas used:            4319755 (0x41ea0b)
+   > gas price:           0.0202 gwei
+   > value sent:          0 ETH
+   > total cost:          0.000087259051 ETH
+
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:      0.000087259051 ETH
+
+
+Summary
+=======
+> Total deployments:   1
+> Final cost:          0.000087259051 ETH
+
+
+- Blocks: 0            Seconds: 0
+
+truffle(arbitrum_testnet)> migrate
+
+Compiling your contracts...
+===========================
+> Everything is up to date, there is nothing to compile.
+
+
+
+Starting migrations...
+======================
+> Network name:    'arbitrum_testnet'
+> Network id:      421611
+> Block gas limit: 56774455 (0x3624f37)
+
+
+1_initial_deploy.js
+===================
+
+   Replacing 'Proxy'
+   -----------------
+   > transaction hash:    0x477d49376a501d696d1d6c3b90e203e71c1d1ef816a073560de28beb7a80b8ed
+   > Blocks: 3            Seconds: 5
+   > contract address:    0x871fAee277bC6D7A695566F6f60C22CD9d8714Ef
+   > block number:        4743830
+   > block timestamp:     1632293610
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.4986889611574
+   > gas used:            8106725 (0x7bb2e5)
+   > gas price:           0.0202 gwei
+   > value sent:          0 ETH
+   > total cost:          0.000163755845 ETH
+
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:      0.000163755845 ETH
+
+
+Summary
+=======
+> Total deployments:   1
+> Final cost:          0.000163755845 ETH
+
+
+- Blocks: 0            Seconds: 0
+```
