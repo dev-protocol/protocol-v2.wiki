@@ -486,3 +486,42 @@ Summary
 > Total deployments:   0
 > Final cost:          0 undefined
 ```
+
+```
+Starting migrations...
+======================
+> Network name:    'arbitrum_testnet'
+> Network id:      421611
+> Block gas limit: 57378852 (0x36b8824)
+
+
+1_update-metrics-factory.js
+===========================
+
+   Replacing 'MetricsFactory'
+   --------------------------
+   > transaction hash:    0x2d948429f722d6607e51968449a6e7d383406d30248dc6d22b0b39a69c098136
+   > Blocks: 0            Seconds: 0
+   > contract address:    0x0a1997c769F54b3F81AD80D6851ae56f5735f6b2
+   > block number:        5609638
+   > block timestamp:     1634281000
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.4568706859183
+   > gas used:            32406011 (0x1ee79fb)
+   > gas price:           0.0202 gwei
+   > value sent:          0 ETH
+   > total cost:          0.0006546014222 ETH
+
+logic address:0x0a1997c769F54b3F81AD80D6851ae56f5735f6b2
+admin address:0x00551f424BD3426A1B15eb1Ea4680cc2bf7E9D76
+impl address:0x0a1997c769F54b3F81AD80D6851ae56f5735f6b2
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:     0.0006546014222 ETH
+
+
+Summary
+=======
+> Total deployments:   1
+> Final cost:          0.0006546014222 ETH
+```
