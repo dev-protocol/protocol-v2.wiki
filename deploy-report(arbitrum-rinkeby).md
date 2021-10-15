@@ -1,3 +1,4 @@
+```
 Starting migrations...
 ======================
 > Network name:    'arbitrum_testnet'
@@ -449,3 +450,4 @@ finished to initialize
    > Saving artifacts
    -------------------------------------
    > Total cost:      0.001001572156 ETH
+```
