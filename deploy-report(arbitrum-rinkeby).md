@@ -451,3 +451,38 @@ finished to initialize
    -------------------------------------
    > Total cost:      0.001001572156 ETH
 ```
+
+```
+taniguchieinoMacBook-Pro:protocol-l2 taniguchiakira$ npx truffle migrate --network arbitrum_testnet
+
+Compiling your contracts...
+===========================
+> Compiling ./contracts/test/common/proxy/UpgradeabilityLibraryV1.sol
+> Compiling ./contracts/test/common/proxy/UpgradeabilityLibraryV2.sol
+> Artifacts written to /Users/taniguchiakira/frame00/protocol-l2/build/arbitrum-contracts
+> Compiled successfully using:
+   - solc: 0.8.9+commit.e5eed63a.Emscripten.clang
+
+
+
+Starting migrations...
+======================
+> Network name:    'arbitrum_testnet'
+> Network id:      421611
+> Block gas limit: 53747444 (0x3341ef4)
+
+
+1_grant-roll.js
+===============
+dev arbitrum address:0xc28BBE3B5ec1b06FDe258864f12c1577DaDFadDC
+minter role:0x9f2df0fed2c77648de5860a4cc508cd0818c85b8b8a1ab4ceeef8d981c8956a6
+buner role:0x3c11d16cbaffd01df69ce1c404f6340ee057498f5f00246190ea54220576a848
+   -------------------------------------
+   > Total cost:                   0 undefined
+
+
+Summary
+=======
+> Total deployments:   0
+> Final cost:          0 undefined
+```
