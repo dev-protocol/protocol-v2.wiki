@@ -531,3 +531,26 @@ Summary
 github market deployed to: 0x1CF5A65D5594C507D797c855D71cF5524B15a639
 market proxy deployed to: 0x377B7d9C2DA6eD293EA62d2bCdA1cF54009751F8
 ```
+
+# policy
+```
+1_deploy-policy.js
+==================
+
+   Deploying 'Policy1'
+   -------------------
+   > transaction hash:    0x21a6ebfb247cabd9ca5e2cf3c84a37ea5b5fc7c79947f4e55a268b7e9f234044
+   > Blocks: 2            Seconds: 5
+   > contract address:    0xf20f18502dDb81ff4265D4E7B09a754a1BbC4782
+   > block number:        5701342
+   > block timestamp:     1634534308
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.4558693499104
+   > gas used:            18882662 (0x1202066)
+   > gas price:           0.0202 gwei
+   > value sent:          0 ETH
+   > total cost:          0.0003814297724 ETH
+
+policy address:0xf20f18502dDb81ff4265D4E7B09a754a1BbC4782
+registry address:0x519d5e729fbE6B3e4607260413Fb684759612465
+```
