@@ -525,3 +525,9 @@ Summary
 > Total deployments:   1
 > Final cost:          0.0006546014222 ETH
 ```
+
+# market
+```
+github market deployed to: 0x1CF5A65D5594C507D797c855D71cF5524B15a639
+market proxy deployed to: 0x377B7d9C2DA6eD293EA62d2bCdA1cF54009751F8
+```
