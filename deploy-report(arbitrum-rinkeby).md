@@ -1,3 +1,4 @@
+# Admin
 ```
 Starting migrations...
 ======================
@@ -27,8 +28,10 @@ admin address:0x00551f424BD3426A1B15eb1Ea4680cc2bf7E9D76
    > Saving artifacts
    -------------------------------------
    > Total cost:     0.0000872909468 ETH
+```
 
-
+# Address Registry
+```
 2_deploy-address-registry.js
 ============================
 
@@ -68,7 +71,11 @@ finished to initialize
    > Saving artifacts
    -------------------------------------
    > Total cost:     0.0002495683538 ETH
-   
+  
+```
+
+# Dev
+```
 3_deploy-dev-arbitrum.js
 ========================
 
@@ -111,7 +118,10 @@ finished to initialize
    -------------------------------------
    > Total cost:     0.0004928297626 ETH
 
+```
 
+# Dev Bridge
+```
 4_deploy-dev-bridge.js
 ======================
 
@@ -153,7 +163,10 @@ finished to initialize
    > Saving artifacts
    -------------------------------------
    > Total cost:     0.0003065820054 ETH
+```
 
+# Lockup
+```
 5_deploy-lockup.js
 ==================
 
@@ -196,7 +209,10 @@ finished to initialize
    -------------------------------------
    > Total cost:     0.0018853198734 ETH
 
+```
 
+# MarketFactory
+```
 6_deploy-market-factory.js
 ==========================
 
@@ -239,7 +255,11 @@ finished to initialize
    -------------------------------------
    > Total cost:     0.0018002352716 ETH
 
+```
 
+# Metrics Factory
+
+```
 7_deploy-metrics-factory.js
 ===========================
 
@@ -282,7 +302,11 @@ finished to initialize
    -------------------------------------
    > Total cost:     0.0006932340232 ETH
 
+```
 
+# Policy Factory
+
+```
 8_deploy-policy-factory.js
 ==========================
 
@@ -324,7 +348,10 @@ finished to initialize
    > Saving artifacts
    -------------------------------------
    > Total cost:     0.0006506099628 ETH
-   
+```
+
+# PropertyFactory
+```
 9_deploy-property-factory.js
 ============================
 
@@ -366,7 +393,11 @@ finished to initialize
    > Saving artifacts
    -------------------------------------
    > Total cost:     0.0005041807082 ETH
-   
+```
+
+# S Tokens Manager
+
+```
 10_deploy-s-tokens-manager.js
 =============================
 
@@ -408,7 +439,11 @@ finished to initialize
    > Saving artifacts
    -------------------------------------
    > Total cost:     0.0023891665746 ETH
+```
 
+# Withdraw
+
+```
 11_deploy-withdraw.js
 =====================
 
