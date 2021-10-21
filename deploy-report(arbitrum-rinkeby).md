@@ -522,6 +522,7 @@ Summary
 > Final cost:          0 undefined
 ```
 
+# update MetricsFactory
 ```
 Starting migrations...
 ======================
@@ -559,6 +560,33 @@ Summary
 =======
 > Total deployments:   1
 > Final cost:          0.0006546014222 ETH
+```
+
+# update MarketFactory
+```
+1_update-metrics-factory.js
+===========================
+
+   Deploying 'MarketFactory'
+   -------------------------
+   > transaction hash:    0x68201238365e877785c568c0dbeab9489ab12912b679c352a4312c2b47b759fd
+   > Blocks: 2            Seconds: 5
+   > contract address:    0x9aA3dc7cAB9008711A0B6EC09632C049e2CF88bE
+   > block number:        5816656
+   > block timestamp:     1634788970
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.4539310132483
+   > gas used:            81028367 (0x4d4650f)
+   > gas price:           0.0202 gwei
+   > value sent:          0 ETH
+   > total cost:          0.0016367730134 ETH
+
+logic address:0x9aA3dc7cAB9008711A0B6EC09632C049e2CF88bE
+admin address:0x00551f424BD3426A1B15eb1Ea4680cc2bf7E9D76
+impl address:0x9aA3dc7cAB9008711A0B6EC09632C049e2CF88bE
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:     0.0016367730134 ETH
 ```
 
 # market
