@@ -1,1 +1,1 @@
-Welcome to the protocol-l2 wiki!
+Welcome to the protocol-v2 wiki!
