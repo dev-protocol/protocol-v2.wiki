@@ -676,4 +676,23 @@ Summary
 =======
 > Total deployments:   1
 > Final cost:          0.0278156354 ETH
+
+Starting migrations...
+======================
+> Network name:    'arbitrum_mainnet'
+> Network id:      42161
+> Block gas limit: 57528542 (0x36dd0de)
+
+
+2_apply-policy.js
+=================
+registry address:0x2ef61A14284A0f45813e492b3696F4BD2cc51B6f
+   -------------------------------------
+   > Total cost:                   0 undefined
+
+
+Summary
+=======
+> Total deployments:   0
+> Final cost:          0 undefined
 ```
