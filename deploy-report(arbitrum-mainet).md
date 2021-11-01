@@ -738,3 +738,10 @@ result: true
 ```
 Created GitHub Market: 0x84b9e407e2Ee76A641b45d007bBFd9e60a13FF7d
 ```
+
+# Treasury
+```
+Compilation finished successfully
+logic address:0x2445C5a8939d3563A29E8E5E8dc11f2BF02Ea374
+proxy address:0x63edE585791FaCBA27d220901f08A55Df8002FE8
+```
