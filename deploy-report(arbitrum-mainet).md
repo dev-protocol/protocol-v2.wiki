@@ -696,3 +696,26 @@ Summary
 > Total deployments:   0
 > Final cost:          0 undefined
 ```
+
+```
+Starting migrations...
+======================
+> Network name:    'arbitrum_mainnet'
+> Network id:      42161
+> Block gas limit: 55905147 (0x3550b7b)
+
+
+1_grant-roll.js
+===============
+dev arbitrum address:0x91F5dC90979b058eBA3be6B7B7e523df7e84e137
+minter role:0x9f2df0fed2c77648de5860a4cc508cd0818c85b8b8a1ab4ceeef8d981c8956a6
+buner role:0x3c11d16cbaffd01df69ce1c404f6340ee057498f5f00246190ea54220576a848
+   -------------------------------------
+   > Total cost:                   0 undefined
+
+
+Summary
+=======
+> Total deployments:   0
+> Final cost:          0 undefined
+```
