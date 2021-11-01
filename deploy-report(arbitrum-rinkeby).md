@@ -588,6 +588,46 @@ impl address:0x9aA3dc7cAB9008711A0B6EC09632C049e2CF88bE
    -------------------------------------
    > Total cost:     0.0016367730134 ETH
 ```
+# update DevArbitrum
+
+```
+Starting migrations...
+======================
+> Network name:    'arbitrum_testnet'
+> Network id:      421611
+> Block gas limit: 46565585 (0x2c688d1)
+
+
+1_update-metrics-factory.js
+===========================
+
+   Deploying 'DevArbitrum'
+   -----------------------
+   > transaction hash:    0x33174735609c0b39a2d708186580adf7d254850be4f212eaf12ee088509efdab
+   > Blocks: 4            Seconds: 5
+   > contract address:    0xf341F5097Aa05E93cf1daFFd7B4249198A92381A
+   > block number:        6190636
+   > block timestamp:     1635738882
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.452816441618019568
+   > gas used:            70235575 (0x42fb5b7)
+   > gas price:           0.026874184 gwei
+   > value sent:          0 ETH
+   > total cost:          0.0018875237658958 ETH
+
+logic address:0xf341F5097Aa05E93cf1daFFd7B4249198A92381A
+admin address:0x00551f424BD3426A1B15eb1Ea4680cc2bf7E9D76
+impl address:0xf341F5097Aa05E93cf1daFFd7B4249198A92381A
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:     0.0018875237658958 ETH
+
+
+Summary
+=======
+> Total deployments:   1
+> Final cost:          0.0018875237658958 ETH
+```
 
 # market
 ```
