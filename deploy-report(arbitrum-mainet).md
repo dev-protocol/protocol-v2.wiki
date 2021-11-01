@@ -720,8 +720,15 @@ Summary
 > Final cost:          0 undefined
 ```
 
-market
+# market
 ```
 github market deployed to: 0x464c0Abb33536cce871c63484c28e2630A889232
 market proxy deployed to: 0xE642B3a60F6Ef0e6dACF2388725eb487059E7739
+```
+
+# add role to market
+```
+market behavior address:0xE642B3a60F6Ef0e6dACF2388725eb487059E7739
+khaos role:0x444c7f054ec2957114a8613d64ee9711a6b32ee2f08f102fcabfd7a79484c411
+result: true
 ```
