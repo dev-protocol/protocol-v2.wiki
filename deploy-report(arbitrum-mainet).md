@@ -719,3 +719,9 @@ Summary
 > Total deployments:   0
 > Final cost:          0 undefined
 ```
+
+market
+```
+github market deployed to: 0x464c0Abb33536cce871c63484c28e2630A889232
+market proxy deployed to: 0xE642B3a60F6Ef0e6dACF2388725eb487059E7739
+```
