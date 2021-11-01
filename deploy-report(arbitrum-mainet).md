@@ -151,3 +151,293 @@ Summary
 > Total deployments:   2
 > Final cost:          0.109658647 ETH
 ```
+
+DevBridge
+```
+Starting migrations...
+======================
+> Network name:    'arbitrum_mainnet'
+> Network id:      42161
+> Block gas limit: 57559086 (0x36e482e)
+
+
+4_deploy-dev-bridge.js
+======================
+
+   Deploying 'DevBridge'
+   ---------------------
+   > transaction hash:    0x198330dbb4668b17156993bb2203bc88be0255c1bbe9c5644187bb73cf37b525
+   > Blocks: 0            Seconds: 0
+   > contract address:    0x926D9cb13bAb3482836566c423cFE6a3Bc910330
+   > block number:        2755102
+   > block timestamp:     1635745741
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             3.766910401186980409
+   > gas used:            29538928 (0x1c2ba70)
+   > gas price:           1.4 gwei
+   > value sent:          0 ETH
+   > total cost:          0.0413544992 ETH
+
+logic address:0x926D9cb13bAb3482836566c423cFE6a3Bc910330
+admin address:0xa3de020256816b3E2C18Fdc3e849Eed4c5e93C62
+
+   Replacing 'DevProxy'
+   --------------------
+   > transaction hash:    0x5d66fc0ed020deb7a6fa02526374b8b765f5dcd142b898cf764b18f2b4056cde
+   > Blocks: 0            Seconds: 0
+   > contract address:    0x4B1dbc880574D36772E5e138C0ed7718Fe323BD2
+   > block number:        2755106
+   > block timestamp:     1635745741
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             3.755681425310085355
+   > gas used:            8099910 (0x7b9846)
+   > gas price:           1.4 gwei
+   > value sent:          0 ETH
+   > total cost:          0.011339874 ETH
+
+proxy address:0x4B1dbc880574D36772E5e138C0ed7718Fe323BD2
+registry address:0xbeF4DeEA3AE863739Bd402E025c749536f491ffa
+set proxy address to registry
+finished to initialize
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:        0.0526943732 ETH
+
+
+Summary
+=======
+> Total deployments:   2
+> Final cost:          0.0526943732 ETH
+```
+
+Lockup
+```
+Starting migrations...
+======================
+> Network name:    'arbitrum_mainnet'
+> Network id:      42161
+> Block gas limit: 57023709 (0x3661cdd)
+
+
+5_deploy-lockup.js
+==================
+
+   Deploying 'Lockup'
+   ------------------
+   > transaction hash:    0x910c1ad3740e69ace3edc2fa04e84e524e88ed97cc31b3b7358145fc7cbd201b
+   > Blocks: 2            Seconds: 5
+   > contract address:    0xe7a21C310c2344ffF2272e5000533BE76Cd0c52a
+   > block number:        2755148
+   > block timestamp:     1635745834
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             3.634692964743980341
+   > gas used:            85226761 (0x5147509)
+   > gas price:           1.4 gwei
+   > value sent:          0 ETH
+   > total cost:          0.1193174654 ETH
+
+logic address:0xe7a21C310c2344ffF2272e5000533BE76Cd0c52a
+admin address:0xa3de020256816b3E2C18Fdc3e849Eed4c5e93C62
+
+   Replacing 'DevProxy'
+   --------------------
+   > transaction hash:    0x82b18de76731f1d92fdccdc8e1a766b97bc09d97d8f9e124f779b5042dcfff8f
+   > Blocks: 0            Seconds: 0
+   > contract address:    0x1A2B49e10013C40AAC9b6f9e785837bfd329e5e0
+   > block number:        2755152
+   > block timestamp:     1635745857
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             3.623465861770168186
+   > gas used:            8098559 (0x7b92ff)
+   > gas price:           1.4 gwei
+   > value sent:          0 ETH
+   > total cost:          0.0113379826 ETH
+
+proxy address:0x1A2B49e10013C40AAC9b6f9e785837bfd329e5e0
+registry address:0xbeF4DeEA3AE863739Bd402E025c749536f491ffa
+set proxy address to registry
+finished to initialize
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:         0.130655448 ETH
+
+
+Summary
+=======
+> Total deployments:   2
+> Final cost:          0.130655448 ETH
+```
+
+MarketFactory
+```
+Starting migrations...
+======================
+> Network name:    'arbitrum_mainnet'
+> Network id:      42161
+> Block gas limit: 57499247 (0x36d5e6f)
+
+
+6_deploy-market-factory.js
+==========================
+
+   Deploying 'MarketFactory'
+   -------------------------
+   > transaction hash:    0x359142e53073121e5b645b98356a1856f5f3fa794d624f67d1173ca0c2d8f04a
+   > Blocks: 2            Seconds: 9
+   > contract address:    0x7E026eA54F20E08D0149F4B16aa091297f09D96F
+   > block number:        2755175
+   > block timestamp:     1635745901
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             3.508588638213373264
+   > gas used:            81024681 (0x4d456a9)
+   > gas price:           1.4 gwei
+   > value sent:          0 ETH
+   > total cost:          0.1134345534 ETH
+
+logic address:0x7E026eA54F20E08D0149F4B16aa091297f09D96F
+admin address:0xa3de020256816b3E2C18Fdc3e849Eed4c5e93C62
+
+   Replacing 'DevProxy'
+   --------------------
+   > transaction hash:    0xf67755e1527a60c0ba0eea1bcec0dc9dcd4665da2b2552ea00bb40c7f1fe3520
+   > Blocks: 0            Seconds: 0
+   > contract address:    0xa2d49EF868b3F8C9501fF9bC836f0679A45E121c
+   > block number:        2755177
+   > block timestamp:     1635745901
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             3.497359762150706122
+   > gas used:            8099838 (0x7b97fe)
+   > gas price:           1.4 gwei
+   > value sent:          0 ETH
+   > total cost:          0.0113397732 ETH
+
+proxy address:0xa2d49EF868b3F8C9501fF9bC836f0679A45E121c
+registry address:0xbeF4DeEA3AE863739Bd402E025c749536f491ffa
+set proxy address to registry
+finished to initialize
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:        0.1247743266 ETH
+
+
+Summary
+=======
+> Total deployments:   2
+> Final cost:          0.1247743266 ETH
+```
+
+MetricsFactory
+```
+Starting migrations...
+======================
+> Network name:    'arbitrum_mainnet'
+> Network id:      42161
+> Block gas limit: 57234472 (0x3695428)
+
+
+7_deploy-metrics-factory.js
+===========================
+
+   Deploying 'MetricsFactory'
+   --------------------------
+   > transaction hash:    0xa523db6983bf43224b214f1f90cee98bcc699350c75a3cfdd0f9b9597f4e909b
+   > Blocks: 1            Seconds: 5
+   > contract address:    0x45823863D452eb1e57D9b5E79BAa0aa6D62A2cfD
+   > block number:        2755195
+   > block timestamp:     1635745991
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             3.449589630605889025
+   > gas used:            32404555 (0x1ee744b)
+   > gas price:           1.4 gwei
+   > value sent:          0 ETH
+   > total cost:          0.045366377 ETH
+
+logic address:0x45823863D452eb1e57D9b5E79BAa0aa6D62A2cfD
+admin address:0xa3de020256816b3E2C18Fdc3e849Eed4c5e93C62
+
+   Replacing 'DevProxy'
+   --------------------
+   > transaction hash:    0x39ff5c32197ca9b49a89c9ee4323ef56ab55dd0d79cbffd6dd9d1c98f6a05e90
+   > Blocks: 0            Seconds: 0
+   > contract address:    0xEdCF7765B7Be6415D02173e4645604bB1A377929
+   > block number:        2755197
+   > block timestamp:     1635745991
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             3.438360532733826523
+   > gas used:            8099998 (0x7b989e)
+   > gas price:           1.4 gwei
+   > value sent:          0 ETH
+   > total cost:          0.0113399972 ETH
+
+proxy address:0xEdCF7765B7Be6415D02173e4645604bB1A377929
+registry address:0xbeF4DeEA3AE863739Bd402E025c749536f491ffa
+set proxy address to registry
+finished to initialize
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:        0.0567063742 ETH
+
+
+Summary
+=======
+> Total deployments:   2
+> Final cost:          0.0567063742 ETH
+```
+
+PolicyFactroy
+```
+Starting migrations...
+======================
+> Network name:    'arbitrum_mainnet'
+> Network id:      42161
+> Block gas limit: 57384665 (0x36b9ed9)
+
+
+8_deploy-policy-factory.js
+==========================
+
+   Deploying 'PolicyFactory'
+   -------------------------
+   > transaction hash:    0xd76b20d88d228a31f42313f45863ff24360a92d440b2dbf95476d5193cebffc4
+   > Blocks: 0            Seconds: 0
+   > contract address:    0xf8BD1e514dd2F74e6319F9CB237A4EeE67682d8a
+   > block number:        2755254
+   > block timestamp:     1635746156
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             3.402376211527474447
+   > gas used:            24105035 (0x16fd04b)
+   > gas price:           1.4 gwei
+   > value sent:          0 ETH
+   > total cost:          0.033747049 ETH
+
+logic address:0xf8BD1e514dd2F74e6319F9CB237A4EeE67682d8a
+admin address:0xa3de020256816b3E2C18Fdc3e849Eed4c5e93C62
+
+   Replacing 'DevProxy'
+   --------------------
+   > transaction hash:    0x0a39edad0c59dc04f6fdf1f4e23c94c4cf4048b452f85309087b78252774fab0
+   > Blocks: 0            Seconds: 0
+   > contract address:    0x2ef61A14284A0f45813e492b3696F4BD2cc51B6f
+   > block number:        2755256
+   > block timestamp:     1635746156
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             3.391149115485205897
+   > gas used:            8098554 (0x7b92fa)
+   > gas price:           1.4 gwei
+   > value sent:          0 ETH
+   > total cost:          0.0113379756 ETH
+
+proxy address:0x2ef61A14284A0f45813e492b3696F4BD2cc51B6f
+registry address:0xbeF4DeEA3AE863739Bd402E025c749536f491ffa
+set proxy address to registry
+finished to initialize
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:        0.0450850246 ETH
+
+
+Summary
+=======
+> Total deployments:   2
+> Final cost:          0.0450850246 ETH
+```
