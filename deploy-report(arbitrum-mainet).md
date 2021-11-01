@@ -441,3 +441,61 @@ Summary
 > Total deployments:   2
 > Final cost:          0.0450850246 ETH
 ```
+
+PropertyFactory
+```
+Starting migrations...
+======================
+> Network name:    'arbitrum_mainnet'
+> Network id:      42161
+> Block gas limit: 57525786 (0x36dc61a)
+
+
+9_deploy-property-factory.js
+============================
+
+   Deploying 'PropertyFactory'
+   ---------------------------
+   > transaction hash:    0xec523139ed60fd129cc44abb6352ec6a56045b1abe7f7b3694c2c61423cb2743
+   > Blocks: 1            Seconds: 5
+   > contract address:    0x09387230Ec62635780825B15c57973CFB5C97100
+   > block number:        2755275
+   > block timestamp:     1635746235
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             3.277002626345793535
+   > gas used:            80284455 (0x4c90b27)
+   > gas price:           1.4 gwei
+   > value sent:          0 ETH
+   > total cost:          0.112398237 ETH
+
+logic address:0x09387230Ec62635780825B15c57973CFB5C97100
+admin address:0xa3de020256816b3E2C18Fdc3e849Eed4c5e93C62
+
+   Replacing 'DevProxy'
+   --------------------
+   > transaction hash:    0xd4bfcb41b4d7e5458edd35db301ae83c1f7e707570e40e81339cc795f1be95d0
+   > Blocks: 0            Seconds: 0
+   > contract address:    0xa4C8A1E3012E8fBE21f2936DEab6dD50A0A05774
+   > block number:        2755277
+   > block timestamp:     1635746235
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             3.265775602391578477
+   > gas used:            8098502 (0x7b92c6)
+   > gas price:           1.4 gwei
+   > value sent:          0 ETH
+   > total cost:          0.0113379028 ETH
+
+proxy address:0xa4C8A1E3012E8fBE21f2936DEab6dD50A0A05774
+registry address:0xbeF4DeEA3AE863739Bd402E025c749536f491ffa
+set proxy address to registry
+finished to initialize
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:        0.1237361398 ETH
+
+
+Summary
+=======
+> Total deployments:   2
+> Final cost:          0.1237361398 ETH
+```
