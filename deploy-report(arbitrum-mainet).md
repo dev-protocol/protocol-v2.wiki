@@ -733,3 +733,8 @@ market behavior address:0xE642B3a60F6Ef0e6dACF2388725eb487059E7739
 khaos role:0x444c7f054ec2957114a8613d64ee9711a6b32ee2f08f102fcabfd7a79484c411
 result: true
 ```
+
+# githubmarket create
+```
+Created GitHub Market: 0x84b9e407e2Ee76A641b45d007bBFd9e60a13FF7d
+```
