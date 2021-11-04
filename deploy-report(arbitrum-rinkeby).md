@@ -666,7 +666,8 @@ proxy address:0xB398982a2301252F0eFbfaF320f9816cD5869007
 
 # YoutuebMarket
 ```
+$ npx hardhat run scripts/deploy-youtube-market-v2.ts  --network arbitrumRinkeby
 No need to generate any newer typings.
-youtube market deployed to: 0xE134fDd915b127580d24c81050B14a41F0cBc529
-market proxy deployed to: 0xA3CB10662F26d80b4F62E7893C6aD6df07987476
+youtube market deployed to: 0xAd3d7435b43cd1cc7a469AF2ae6Da22f23419F88
+market proxy deployed to: 0x9bCb3F85b0b01968F5e0100652a53958c8558452
 ```
