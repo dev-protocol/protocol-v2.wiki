@@ -671,3 +671,58 @@ No need to generate any newer typings.
 youtube market deployed to: 0xAd3d7435b43cd1cc7a469AF2ae6Da22f23419F88
 market proxy deployed to: 0x9bCb3F85b0b01968F5e0100652a53958c8558452
 ```
+
+# MarketFactory update
+```
+1_redeploy-market-factory.js
+============================
+
+   Deploying 'MarketFactory'
+   -------------------------
+   > transaction hash:    0xe96f09eff2f131975936df875e70d248f6f58d9452d06308d3b6090065054a9c
+   > Blocks: 3            Seconds: 9
+   > contract address:    0xFe44bC7D5EabD477bEB56224Ec2D73D9cFC6F9c2
+   > block number:        6795634
+   > block timestamp:     1637214463
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.451888715310172893
+   > gas used:            90524671 (0x5654bff)
+   > gas price:           0.020019676 gwei
+   > value sent:          0 ETH
+   > total cost:          0.001812274583426596 ETH
+
+logic address:0xFe44bC7D5EabD477bEB56224Ec2D73D9cFC6F9c2
+admin address:0x00551f424BD3426A1B15eb1Ea4680cc2bf7E9D76
+
+   Deploying 'DevProxy'
+   --------------------
+   > transaction hash:    0x44f7d88e539b1e3267c3b54c7ce6765afd02333a0da812a8d7292d844864ce46
+   > Blocks: 0            Seconds: 0
+   > contract address:    0x6EA7a231dc747fBEf931639B15908625f31287bf
+   > block number:        6795638
+   > block timestamp:     1637214463
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.451807615145944763
+   > gas used:            8102045 (0x7ba09d)
+   > gas price:           0.020019676 gwei
+   > value sent:          0 ETH
+   > total cost:          0.00016220031583742 ETH
+
+proxy address:0x6EA7a231dc747fBEf931639B15908625f31287bf
+registry address:0x519d5e729fbE6B3e4607260413Fb684759612465
+set proxy address to registry
+set proxy address is 0x6EA7a231dc747fBEf931639B15908625f31287bf
+[
+  '0xeb85170bCE4Ea8a9ca0fb5B6620aB74Ef111a50C',
+  '0x53f8A1DEe0aF272d995aF1e206116172c00f2eb4'
+]
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:     0.001974474899264016 ETH
+
+
+Summary
+=======
+> Total deployments:   2
+> Final cost:          0.001974474899264016 ETH
+```
