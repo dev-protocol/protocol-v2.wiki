@@ -745,3 +745,62 @@ Compilation finished successfully
 logic address:0x2445C5a8939d3563A29E8E5E8dc11f2BF02Ea374
 proxy address:0x63edE585791FaCBA27d220901f08A55Df8002FE8
 ```
+
+# redeploy MarketFactory
+```
+Starting migrations...
+======================
+> Network name:    'arbitrum_mainnet'
+> Network id:      42161
+> Block gas limit: 57284876 (0x36a190c)
+
+
+1_redeploy-market-factory.js
+============================
+
+   Deploying 'MarketFactory'
+   -------------------------
+   > transaction hash:    0x0016a523edffc1f66175fadb197da0be21a6d288f3de79524afb52612e30ad27
+   > Blocks: 2            Seconds: 5
+   > contract address:    0xEdC0BEe23d2e6642957fB3Ea8C2ce87537BA39A1
+   > block number:        3446476
+   > block timestamp:     1638234920
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             2.297656109096520941
+   > gas used:            90519519 (0x56537df)
+   > gas price:           1.4 gwei
+   > value sent:          0 ETH
+   > total cost:          0.1267273266 ETH
+
+logic address:0xEdC0BEe23d2e6642957fB3Ea8C2ce87537BA39A1
+admin address:0xa3de020256816b3E2C18Fdc3e849Eed4c5e93C62
+
+   Deploying 'DevProxy'
+   --------------------
+   > transaction hash:    0x5781417a57557b0fbd5296999b890c8a71b1bb1748204f7e4c52a36efb24411c
+   > Blocks: 0            Seconds: 0
+   > contract address:    0xaF490bA3EaFf9495f01407EC22027bD90eaFABb1
+   > block number:        3446484
+   > block timestamp:     1638234920
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             2.273488526709016841
+   > gas used:            21534113 (0x14895a1)
+   > gas price:           1.4 gwei
+   > value sent:          0 ETH
+   > total cost:          0.0301477582 ETH
+
+proxy address:0xaF490bA3EaFf9495f01407EC22027bD90eaFABb1
+registry address:0xbeF4DeEA3AE863739Bd402E025c749536f491ffa
+set proxy address to registry
+set proxy address is 0xaF490bA3EaFf9495f01407EC22027bD90eaFABb1
+[ '0x84b9e407e2Ee76A641b45d007bBFd9e60a13FF7d' ]
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:        0.1568750848 ETH
+
+
+Summary
+=======
+> Total deployments:   2
+> Final cost:          0.1568750848 ETH
+```
