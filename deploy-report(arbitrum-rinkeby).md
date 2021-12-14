@@ -727,7 +727,7 @@ Summary
 > Final cost:          0.001974474899264016 ETH
 ```
 
-update s token manager
+# update s token manager
 ```
 1_update-s-token-manager.js
 ===========================
