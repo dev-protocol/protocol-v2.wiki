@@ -726,3 +726,37 @@ Summary
 > Total deployments:   2
 > Final cost:          0.001974474899264016 ETH
 ```
+
+update s token manager
+```
+1_update-s-token-manager.js
+===========================
+
+   Deploying 'STokensManager'
+   --------------------------
+   > transaction hash:    0x0b2e55fe4ea87da8064a2d31c2d353ca14fa48244e8abf8caaa5dece00eb7f41
+   > Blocks: 2            Seconds: 9
+   > contract address:    0x50aA1325c07f0e74bF061337e13650464CC0f0b5
+   > block number:        7522568
+   > block timestamp:     1639467755
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.450421500424982177
+   > gas used:            128325614 (0x7a617ee)
+   > gas price:           0.020561404 gwei
+   > value sent:          0 ETH
+   > total cost:          0.002638554793002056 ETH
+
+logic address:0x50aA1325c07f0e74bF061337e13650464CC0f0b5
+admin address:0x00551f424BD3426A1B15eb1Ea4680cc2bf7E9D76
+proxy address:0xe45d65c6d6aA3e2a4c8aAcc0C8153778663fe794
+impl address:0x50aA1325c07f0e74bF061337e13650464CC0f0b5
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:     0.002638554793002056 ETH
+
+
+Summary
+=======
+> Total deployments:   1
+> Final cost:          0.002638554793002056 ETH
+```
