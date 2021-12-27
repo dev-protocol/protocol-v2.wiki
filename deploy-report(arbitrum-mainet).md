@@ -804,3 +804,44 @@ Summary
 > Total deployments:   2
 > Final cost:          0.1568750848 ETH
 ```
+
+s token manager update
+```
+Starting migrations...
+======================
+> Network name:    'arbitrum_mainnet'
+> Network id:      42161
+> Block gas limit: 57371637 (0x36b6bf5)
+
+
+1_update-s-token-manager.js
+===========================
+
+   Deploying 'STokensManager'
+   --------------------------
+   > transaction hash:    0x19a665c0d34541e2192009581d899761e808ffd6d135e2f2a6863d320cda7c3e
+   > Blocks: 2            Seconds: 13
+   > contract address:    0xac1699E45a39FFABF3Cb0C3977bAd35765eEcF9d
+   > block number:        4103536
+   > block timestamp:     1640568466
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             2.195229577458778675
+   > gas used:            121033887 (0x736d49f)
+   > gas price:           1.4 gwei
+   > value sent:          0 ETH
+   > total cost:          0.1694474418 ETH
+
+logic address:0xac1699E45a39FFABF3Cb0C3977bAd35765eEcF9d
+admin address:0xa3de020256816b3E2C18Fdc3e849Eed4c5e93C62
+proxy address:0x40d999931f7055F670511860e24624939e71a96a
+impl address:0xac1699E45a39FFABF3Cb0C3977bAd35765eEcF9d
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:        0.1694474418 ETH
+
+
+Summary
+=======
+> Total deployments:   1
+> Final cost:          0.1694474418 ETH
+```
