@@ -38,7 +38,9 @@
 [proxy](https://mumbai.polygonscan.com/address/0xe0af15141ABd0B31Fb15e250971936Fe8837230a)
 [logic](https://mumbai.polygonscan.com/address/0x6E578dF60EFc8FE16c737ac910585F4B353Ac940)
 
-
+## Withdraw
+[proxy](https://mumbai.polygonscan.com/address/0x5f9d9f40f4d7d8A350745D69e94E20339Df17b83)
+[logic](https://mumbai.polygonscan.com/address/0xe41dA267cd63117E555fC91d1c755BeC1234b397)
 
 
 # deploy log
@@ -577,4 +579,59 @@ Summary
 =======
 > Total deployments:   2
 > Final cost:          0.00770358 ETH
+```
+```
+11_deploy-withdraw.js
+=====================
+
+   Deploying 'Withdraw'
+   --------------------
+   > transaction hash:    0xd0c51d521c6f1231e5de0904a1d50bfbfc98b7efc6ac1ff74a7b391d72c26c1c
+   > Blocks: 3            Seconds: 9
+   > contract address:    0xe41dA267cd63117E555fC91d1c755BeC1234b397
+   > block number:        23510911
+   > block timestamp:     1641277502
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.949000708
+   > gas used:            1131109 (0x114265)
+   > gas price:           2 gwei
+   > value sent:          0 ETH
+   > total cost:          0.002262218 ETH
+
+   Pausing for 2 confirmations...
+   ------------------------------
+   > confirmation number: 2 (block: 23510913)
+logic address:0xe41dA267cd63117E555fC91d1c755BeC1234b397
+admin address:0xa978eA3735B7508E6144F0a007F4f6B4f332DA65
+
+   Replacing 'DevProxy'
+   --------------------
+   > transaction hash:    0x813cba59dae1f40ba11aeb42f17a0b1549d2f63054b173d8c38a5469750a2578
+   > Blocks: 3            Seconds: 5
+   > contract address:    0x5f9d9f40f4d7d8A350745D69e94E20339Df17b83
+   > block number:        23510918
+   > block timestamp:     1641277520
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.947819614
+   > gas used:            590547 (0x902d3)
+   > gas price:           2 gwei
+   > value sent:          0 ETH
+   > total cost:          0.001181094 ETH
+
+   Pausing for 2 confirmations...
+   ------------------------------
+   > confirmation number: 2 (block: 23510922)
+proxy address:0x5f9d9f40f4d7d8A350745D69e94E20339Df17b83
+registry address:0xe2C16936413D74c667aeF0D040c920BF639067d4
+set proxy address to registry
+finished to initialize
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:         0.003443312 ETH
+
+
+Summary
+=======
+> Total deployments:   2
+> Final cost:          0.003443312 ETH
 ```
