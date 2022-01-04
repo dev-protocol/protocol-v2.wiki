@@ -635,3 +635,21 @@ Summary
 > Total deployments:   2
 > Final cost:          0.003443312 ETH
 ```
+```
+1_grant-roll-dev.js
+===================
+dev address:0xcbc698ed514dF6e54932a22515d6D0C27E4DA091
+minter role:0x9f2df0fed2c77648de5860a4cc508cd0818c85b8b8a1ab4ceeef8d981c8956a6
+buner role:0x3c11d16cbaffd01df69ce1c404f6340ee057498f5f00246190ea54220576a848
+dev bridge address:0xf47d2BF057394977d85f3BC92ECe1e4325683aEe
+burner roll:true
+minter roll:true
+   -------------------------------------
+   > Total cost:                   0 undefined
+
+
+Summary
+=======
+> Total deployments:   0
+> Final cost:          0 undefined
+```
