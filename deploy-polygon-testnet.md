@@ -42,6 +42,8 @@
 [proxy](https://mumbai.polygonscan.com/address/0x5f9d9f40f4d7d8A350745D69e94E20339Df17b83)
 [logic](https://mumbai.polygonscan.com/address/0xe41dA267cd63117E555fC91d1c755BeC1234b397)
 
+## Policy
+[logic](https://mumbai.polygonscan.com/address/0x0123A9Ddfd755aA8D5ace41962079747C66053EA)
 
 # deploy log
 ```
@@ -652,4 +654,39 @@ Summary
 =======
 > Total deployments:   0
 > Final cost:          0 undefined
+```
+```
+1_deploy-policy.js
+==================
+regProxyAddress address:0xe2C16936413D74c667aeF0D040c920BF639067d4
+mintPerSecondAndAsset address:132000000000000
+presumptiveAssets address:1650
+
+   Deploying 'Policy1'
+   -------------------
+   > transaction hash:    0xe0a1229c83513603ddfc3a2392b4bea0bd38fa53aee9139c330ceb366b1dcb5e
+   > Blocks: 2            Seconds: 5
+   > contract address:    0x0123A9Ddfd755aA8D5ace41962079747C66053EA
+   > block number:        23512025
+   > block timestamp:     1641279802
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.945859222
+   > gas used:            655735 (0xa0177)
+   > gas price:           2 gwei
+   > value sent:          0 ETH
+   > total cost:          0.00131147 ETH
+
+   Pausing for 2 confirmations...
+   ------------------------------
+   > confirmation number: 2 (block: 23512029)
+policy address:0x0123A9Ddfd755aA8D5ace41962079747C66053EA
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:          0.00131147 ETH
+
+
+Summary
+=======
+> Total deployments:   1
+> Final cost:          0.00131147 ETH
 ```
