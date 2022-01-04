@@ -8,7 +8,7 @@
 
 
 
-# Admin
+# deploy log
 ```
 Starting migrations...
 ======================
@@ -49,7 +49,6 @@ Summary
 > Final cost:          0.000945524 ETH
 ```
 
-# AddressRegistry
 ```
 1_deploy-address-registry.js
 ============================
