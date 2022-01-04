@@ -690,3 +690,20 @@ Summary
 > Total deployments:   1
 > Final cost:          0.00131147 ETH
 ```
+```
+2_apply-policy.js
+=================
+PolicyFactory address:0x0f85eC41980E86847Ba57eA763E9c5f88f829554
+Policy address:0x0123A9Ddfd755aA8D5ace41962079747C66053EA
+Address Registry address:0xe2C16936413D74c667aeF0D040c920BF639067d4
+registry address:0x0f85eC41980E86847Ba57eA763E9c5f88f829554
+setPolicy address:0x0123A9Ddfd755aA8D5ace41962079747C66053EA
+   -------------------------------------
+   > Total cost:                   0 undefined
+
+
+Summary
+=======
+> Total deployments:   0
+> Final cost:          0 undefined
+```
