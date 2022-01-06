@@ -50,9 +50,8 @@
 [logic](https://mumbai.polygonscan.com/address/0x2c7521a183cbda03ab8ee30cd81ebb6f585345ca)
 
 ## Treasury
-
+[proxy](https://mumbai.polygonscan.com/address/0x8a823099402d52b915cdeb8f19b9e89e8d5e227c)
 [logic](https://mumbai.polygonscan.com/address/0x914f5c828c295309c5a1444ef9ff1fa9d3328868)
-
 
 # deploy log
 ```
