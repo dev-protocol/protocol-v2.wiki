@@ -47,6 +47,7 @@
 
 ## GitHubMarket
 [logic](https://mumbai.polygonscan.com/address/0x2c7521a183cbda03ab8ee30cd81ebb6f585345ca)
+[proxy](https://mumbai.polygonscan.com/address/0x1b0e6887a30f135dd71c61c7c3dc5cfed09610fb)
 
 # deploy log
 ```
