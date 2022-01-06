@@ -49,6 +49,11 @@
 [proxy](https://mumbai.polygonscan.com/address/0x1b0e6887a30f135dd71c61c7c3dc5cfed09610fb)
 [logic](https://mumbai.polygonscan.com/address/0x2c7521a183cbda03ab8ee30cd81ebb6f585345ca)
 
+## Treasury
+
+[logic](https://mumbai.polygonscan.com/address/0x914f5c828c295309c5a1444ef9ff1fa9d3328868)
+
+
 # deploy log
 ```
 Starting migrations...
