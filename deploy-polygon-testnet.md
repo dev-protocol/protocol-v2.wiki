@@ -7,8 +7,8 @@
 [logic](https://mumbai.polygonscan.com/address/0x74F703b1A0F077bbE31D83Faf00E807a58EE433E)
 
 ## Dev
-[proxy](https://mumbai.polygonscan.com/address/0xcbc698ed514dF6e54932a22515d6D0C27E4DA091)
-[logic](https://mumbai.polygonscan.com/address/0x50Ea71c70D2399037A1bAeeC15Afbfb3417aFeff)
+[proxy](https://mumbai.polygonscan.com/address/0xE071bb5861e2352C89992799896D124F1bA5d599)
+[logic](https://mumbai.polygonscan.com/address/0xd298abbEd7d97EC2450614294b2aA4c1fb1470fA)
 
 ## DevBridge
 [proxy](https://mumbai.polygonscan.com/address/0xf47d2BF057394977d85f3BC92ECe1e4325683aEe)
@@ -714,4 +714,74 @@ Summary
 =======
 > Total deployments:   0
 > Final cost:          0 undefined
+```
+```
+Compiling your contracts...
+===========================
+> Everything is up to date, there is nothing to compile.
+
+
+
+Starting migrations...
+======================
+> Network name:    'polygon_testnet'
+> Network id:      80001
+> Block gas limit: 21289144 (0x144d8b8)
+
+
+3_2_deploy-dev-polygon.js
+=========================
+
+   Deploying 'DevPolygon'
+   ----------------------
+   > transaction hash:    0x8bf36d827abddd381d7d3137031615ec0a2566f1403a45fa81656c78f8de1a8a
+   > Blocks: 5            Seconds: 9
+   > contract address:    0xd298abbEd7d97EC2450614294b2aA4c1fb1470fA
+   > block number:        23628932
+   > block timestamp:     1641533845
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.596833322487802103
+   > gas used:            1695141 (0x19dda5)
+   > gas price:           2 gwei
+   > value sent:          0 ETH
+   > total cost:          0.003390282 ETH
+
+   Pausing for 2 confirmations...
+   ------------------------------
+   > confirmation number: 2 (block: 23628936)
+logic address:0xd298abbEd7d97EC2450614294b2aA4c1fb1470fA
+admin address:0xa978eA3735B7508E6144F0a007F4f6B4f332DA65
+
+   Replacing 'DevProxy'
+   --------------------
+   > transaction hash:    0x20b397ba898f2b61c9b91a595a83b949cbf368a54d7cab2998a76e732664fc05
+   > Blocks: 2            Seconds: 5
+   > contract address:    0xE071bb5861e2352C89992799896D124F1bA5d599
+   > block number:        23628941
+   > block timestamp:     1641533863
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.595652228487802103
+   > gas used:            590547 (0x902d3)
+   > gas price:           2 gwei
+   > value sent:          0 ETH
+   > total cost:          0.001181094 ETH
+
+   Pausing for 2 confirmations...
+   ------------------------------
+   > confirmation number: 3 (block: 23628946)
+proxy address:0xE071bb5861e2352C89992799896D124F1bA5d599
+registry address:0xe2C16936413D74c667aeF0D040c920BF639067d4
+set proxy address to registry
+finished to initialize
+child chain manager proxy address:0xb5505a6d998549090530911180f38aC5130101c6
+depositer role:0x8f4f2da22e8ac8f11e15f9fc141cddbb5deea8800186560abb6e68c5496619a9
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:         0.004571376 ETH
+
+
+Summary
+=======
+> Total deployments:   2
+> Final cost:          0.004571376 ETH
 ```
