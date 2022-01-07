@@ -6,6 +6,10 @@
 [proxy](https://polygonscan.com/address/0xbeF4DeEA3AE863739Bd402E025c749536f491ffa)
 [logic](https://polygonscan.com/address/0x0a15Ccf5E6029AaAeBc5F01b09d3C240Dc56c5f9)
 
+## Dev
+[proxy](https://polygonscan.com/address/0x91F5dC90979b058eBA3be6B7B7e523df7e84e137)
+[logic](https://polygonscan.com/address/0x56ff6F36287aB1D9A8FFCb498e96fF1051B4Fa0E)
+
 
 # deploy log
 ```
