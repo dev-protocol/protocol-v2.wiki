@@ -105,3 +105,74 @@ Summary
 Done in 250.35s.
 
 ```
+```
+Compiling your contracts...
+===========================
+> Everything is up to date, there is nothing to compile.
+
+
+
+Starting migrations...
+======================
+> Network name:    'polygon_mainnet'
+> Network id:      137
+> Block gas limit: 15428173 (0xeb6a4d)
+
+
+3_deploy-dev.js
+===============
+
+   Deploying 'Dev'
+   ---------------
+   > transaction hash:    0x19dd51af7fae6a2a19a1dcb80694253a0624d2a37cced383a170d6a0e0f5cffb
+   > Blocks: 7            Seconds: 13
+   > contract address:    0x56ff6F36287aB1D9A8FFCb498e96fF1051B4Fa0E
+   > block number:        23425584
+   > block timestamp:     1641524078
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             234.594136837289522498
+   > gas used:            1532839 (0x1763a7)
+   > gas price:           390.000000001 gwei
+   > value sent:          0 ETH
+   > total cost:          0.597807210001532839 ETH
+
+   Pausing for 2 confirmations...
+   ------------------------------
+   > confirmation number: 2 (block: 23425588)
+logic address:0x56ff6F36287aB1D9A8FFCb498e96fF1051B4Fa0E
+admin address:0xa3de020256816b3E2C18Fdc3e849Eed4c5e93C62
+
+   Replacing 'DevProxy'
+   --------------------
+   > transaction hash:    0xdf01fee76c51a2677b7b5742d9a1441b2962ffc1a6be440d232d662b788db4f2
+   > Blocks: 23           Seconds: 49
+   > contract address:    0x91F5dC90979b058eBA3be6B7B7e523df7e84e137
+   > block number:        23425613
+   > block timestamp:     1641524140
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             234.363823507288931951
+   > gas used:            590547 (0x902d3)
+   > gas price:           390.000000001 gwei
+   > value sent:          0 ETH
+   > total cost:          0.230313330000590547 ETH
+
+   Pausing for 2 confirmations...
+   ------------------------------
+   > confirmation number: 2 (block: 23425616)
+proxy address:0x91F5dC90979b058eBA3be6B7B7e523df7e84e137
+registry address:0xbeF4DeEA3AE863739Bd402E025c749536f491ffa
+set proxy address to registry
+finished to initialize
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:     0.828120540002123386 ETH
+
+
+Summary
+=======
+> Total deployments:   2
+> Final cost:          0.828120540002123386 ETH
+
+
+Done in 146.08s.
+```
