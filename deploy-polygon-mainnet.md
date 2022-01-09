@@ -42,6 +42,8 @@
 [proxy](https://polygonscan.com/address/0x60d1743fc6791aEDB833E4aED604eccb9EC838DE)
 [logic](https://polygonscan.com/address/0xa973f7Cf0Af9b123F869d4b1A0d18dE0a9FbB973)
 
+## Policy1
+[logic](https://polygonscan.com/address/0x7ac4EfeC465313C40A1294111aF88863eb7D3797)
 
 
 # deploy log
@@ -912,4 +914,123 @@ Summary
 
 
 Done in 27.82s.
+```
+```
+Compiling your contracts...
+===========================
+> Everything is up to date, there is nothing to compile.
+
+
+
+Starting migrations...
+======================
+> Network name:    'polygon_mainnet'
+> Network id:      137
+> Block gas limit: 15000000 (0xe4e1c0)
+
+
+1_grant-roll-dev.js
+===================
+dev address:0xA5577D1cec2583058A6Bd6d5DEAC44797c205701
+minter role:0x9f2df0fed2c77648de5860a4cc508cd0818c85b8b8a1ab4ceeef8d981c8956a6
+buner role:0x3c11d16cbaffd01df69ce1c404f6340ee057498f5f00246190ea54220576a848
+dev bridge address:0xbB4b509f08DA1Ee4Bc0D1CD1098a995D4FEC392D
+burner roll:true
+minter roll:true
+   -------------------------------------
+   > Total cost:                   0 undefined
+
+
+Summary
+=======
+> Total deployments:   0
+> Final cost:          0 undefined
+
+
+Done in 43.53s.
+```
+```
+Compiling your contracts...
+===========================
+> Everything is up to date, there is nothing to compile.
+
+
+
+Starting migrations...
+======================
+> Network name:    'polygon_mainnet'
+> Network id:      137
+> Block gas limit: 16748980 (0xff91b4)
+
+
+1_deploy-policy.js
+==================
+regProxyAddress address:0xbeF4DeEA3AE863739Bd402E025c749536f491ffa
+mintPerSecondAndAsset address:6100000000000
+presumptiveAssets address:1647
+
+   Deploying 'Policy1'
+   -------------------
+   > transaction hash:    0x709d4e93b443ea52669754bc63b45fe1b96e837a1aa194a7d58a8293c51e14e8
+   > Blocks: 5            Seconds: 17
+   > contract address:    0x7ac4EfeC465313C40A1294111aF88863eb7D3797
+   > block number:        23520890
+   > block timestamp:     1641738647
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             232.055068787878877101
+   > gas used:            655735 (0xa0177)
+   > gas price:           30 gwei
+   > value sent:          0 ETH
+   > total cost:          0.01967205 ETH
+
+   Pausing for 2 confirmations...
+   ------------------------------
+   > confirmation number: 1 (block: 23520895)
+   > confirmation number: 3 (block: 23520897)
+policy address:0x7ac4EfeC465313C40A1294111aF88863eb7D3797
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:          0.01967205 ETH
+
+
+Summary
+=======
+> Total deployments:   1
+> Final cost:          0.01967205 ETH
+
+
+Done in 48.46s.
+```
+```
+Compiling your contracts...
+===========================
+> Everything is up to date, there is nothing to compile.
+
+
+
+Starting migrations...
+======================
+> Network name:    'polygon_mainnet'
+> Network id:      137
+> Block gas limit: 15718233 (0xefd759)
+
+
+2_apply-policy.js
+=================
+PolicyFactory address:0xD42c04179410a38BE95737e663480a7CC42B9C05
+Policy address:0x7ac4EfeC465313C40A1294111aF88863eb7D3797
+Address Registry address:0xbeF4DeEA3AE863739Bd402E025c749536f491ffa
+registry address:0xD42c04179410a38BE95737e663480a7CC42B9C05
+setPolicy address:0x7ac4EfeC465313C40A1294111aF88863eb7D3797
+   -------------------------------------
+   > Total cost:                   0 undefined
+
+
+Summary
+=======
+> Total deployments:   0
+> Final cost:          0 undefined
+
+
+Done in 48.41s.
 ```
