@@ -785,3 +785,61 @@ Summary
 > Total deployments:   2
 > Final cost:          0.004571376 ETH
 ```
+```
+3_2_deploy-dev-polygon.js
+=========================
+
+   Replacing 'DevPolygon'
+   ----------------------
+   > transaction hash:    0xc9a085786c0ff48be80ec9381f0b4e3de6581f1a0ec84ac962615aebf3a8bac4
+   > Blocks: 2            Seconds: 10
+   > contract address:    0x2982DF33dB6fC6FCBbb27E51328562561ede5753
+   > block number:        23767280
+   > block timestamp:     1641881136
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.590991972526790346
+   > gas used:            1695141 (0x19dda5)
+   > gas price:           1.999999977 gwei
+   > value sent:          0 ETH
+   > total cost:          0.003390281961011757 ETH
+
+   Pausing for 2 confirmations...
+   ------------------------------
+   > confirmation number: 1 (block: 23767282)
+   > confirmation number: 2 (block: 23767283)
+logic address:0x2982DF33dB6fC6FCBbb27E51328562561ede5753
+admin address:0xa978eA3735B7508E6144F0a007F4f6B4f332DA65
+
+   Replacing 'DevProxy'
+   --------------------
+   > transaction hash:    0xe3adf6bf4bb919c49cf71f4fb812c220459f3aec4e07dfe856d4e23267370714
+   > Blocks: 2            Seconds: 10
+   > contract address:    0x4c0af2506Cf270D1902EBF2caE2d765042391e8a
+   > block number:        23767287
+   > block timestamp:     1641881164
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.589810878540372927
+   > gas used:            590547 (0x902d3)
+   > gas price:           1.999999977 gwei
+   > value sent:          0 ETH
+   > total cost:          0.001181093986417419 ETH
+
+   Pausing for 2 confirmations...
+   ------------------------------
+   > confirmation number: 2 (block: 23767290)
+proxy address:0x4c0af2506Cf270D1902EBF2caE2d765042391e8a
+registry address:0xe2C16936413D74c667aeF0D040c920BF639067d4
+set proxy address to registry
+finished to initialize
+child chain manager proxy address:0xb5505a6d998549090530911180f38aC5130101c6
+depositer role:0x8f4f2da22e8ac8f11e15f9fc141cddbb5deea8800186560abb6e68c5496619a9
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:     0.004571375947429176 ETH
+
+
+Summary
+=======
+> Total deployments:   2
+> Final cost:          0.004571375947429176 ETH
+```
