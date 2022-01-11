@@ -7,8 +7,8 @@
 [logic](https://mumbai.polygonscan.com/address/0x74F703b1A0F077bbE31D83Faf00E807a58EE433E)
 
 ## Dev
-[proxy](https://mumbai.polygonscan.com/address/0xE071bb5861e2352C89992799896D124F1bA5d599)
-[logic](https://mumbai.polygonscan.com/address/0xd298abbEd7d97EC2450614294b2aA4c1fb1470fA)
+[proxy](https://mumbai.polygonscan.com/address/0x4c0af2506Cf270D1902EBF2caE2d765042391e8a)
+[logic](https://mumbai.polygonscan.com/address/0x2982DF33dB6fC6FCBbb27E51328562561ede5753)
 
 ## DevBridge
 [proxy](https://mumbai.polygonscan.com/address/0xf47d2BF057394977d85f3BC92ECe1e4325683aEe)
