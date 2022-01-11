@@ -15,8 +15,8 @@
 [logic](https://polygonscan.com/address/0x5862Fb8C0D66310a836914dd1F164f28e5382845)
 
 ## Lockup
-[proxy](https://polygonscan.com/address/0x3590f2DF8185C6E257E7e9c8e87530971dfa231d)
-[logic](https://polygonscan.com/address/0x42767B12d3f07bE0D951a64eE6573B40Ff165C4e)
+[proxy](https://polygonscan.com/address/0x42767B12d3f07bE0D951a64eE6573B40Ff165C4e)
+[logic](https://polygonscan.com/address/0x3590f2DF8185C6E257E7e9c8e87530971dfa231d　　)
 
 ## MarketFactory
 [proxy](https://polygonscan.com/address/0xEA518Ab9551d3cD9Ec4C74df1fa6946B18212178)
