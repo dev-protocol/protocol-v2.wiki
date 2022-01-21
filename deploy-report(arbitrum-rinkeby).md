@@ -1,8 +1,18 @@
 # Link
+## MetricsFactory
+[proxy](https://testnet.arbiscan.io/address/0x650663aD898A018cca44Ac224Be2286D14B7421d)<br>
+[logic](https://testnet.arbiscan.io/address/0x0a1997c769f54b3f81ad80d6851ae56f5735f6b2)
+
+## PropertyFactory
+[proxy](https://testnet.arbiscan.io/address/0x66446E01c5a2fdA8FC5Af640a12E66c078903487)<br>
+[logic](https://testnet.arbiscan.io/address/0x9d8d4d9224a5d612e64dd62df5d28d375466759f)
+
 ## GitHub market
-[market](https://testnet.arbiscan.io/address/0xeb85170bce4ea8a9ca0fb5b6620ab74ef111a50c)
-[behavior proxy](https://testnet.arbiscan.io/address/0x377B7d9C2DA6eD293EA62d2bCdA1cF54009751F8)
-[behavior logic](https://testnet.arbiscan.io/address/0x1cf5a65d5594c507d797c855d71cf5524b15a639#code)
+[market](https://testnet.arbiscan.io/address/0xeb85170bce4ea8a9ca0fb5b6620ab74ef111a50c)<br>
+[behavior proxy](https://testnet.arbiscan.io/address/0x377B7d9C2DA6eD293EA62d2bCdA1cF54009751F8)<br>
+[behavior logic](https://testnet.arbiscan.io/address/0x1cf5a65d5594c507d797c855d71cf5524b15a639)
+
+
 
 # Admin
 ```
