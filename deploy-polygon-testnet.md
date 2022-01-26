@@ -32,7 +32,7 @@
 
 ## PropertyFactory
 [proxy](https://mumbai.polygonscan.com/address/0xcCB7e1454d66fc3c2053694D323c127D2a4b39BA)
-[logic](https://mumbai.polygonscan.com/address/0xe7BCC793B9E78535c2280403eD08C6a7c9F1C704)
+[logic](https://mumbai.polygonscan.com/address/0x5790Dbe36B1c1904BEf671Ed1f11E4d414551578)
 
 ## STokenManager
 [proxy](https://mumbai.polygonscan.com/address/0xe0af15141ABd0B31Fb15e250971936Fe8837230a)
