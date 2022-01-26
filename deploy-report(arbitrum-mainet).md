@@ -2,6 +2,9 @@
 ## Admin
 [logic](https://arbiscan.io/address/0xa3de020256816b3E2C18Fdc3e849Eed4c5e93C62)
 
+## PropertyFactory
+[proxy](https://arbiscan.io/address/0xa4C8A1E3012E8fBE21f2936DEab6dD50A0A05774)
+
 ## [GitHab Market](https://arbiscan.io/address/0x84b9e407e2Ee76A641b45d007bBFd9e60a13FF7d)
 
 # DevAdmin
