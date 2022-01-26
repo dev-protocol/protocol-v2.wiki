@@ -779,3 +779,37 @@ Summary
 > Total deployments:   1
 > Final cost:          0.002638554793002056 ETH
 ```
+
+# update property factory
+```
+1_update-property-factory.js
+============================
+admin address:0x00551f424BD3426A1B15eb1Ea4680cc2bf7E9D76
+property factory proxy address:0x66446E01c5a2fdA8FC5Af640a12E66c078903487
+
+   Deploying 'PropertyFactory'
+   ---------------------------
+   > transaction hash:    0xe8940c4b0df273bbce839dee1464edb5bbf2d46b9c2a7362b6e3123988a77ad3
+   > Blocks: 2            Seconds: 5
+   > contract address:    0xdE221cFF546eDD0469f1BED8DA07361812456861
+   > block number:        9008041
+   > block timestamp:     1643160788
+   > account:             0xDaEca4F52C4bE0d6e7DE675C2FEB4C3006A96C84
+   > balance:             0.449907053507391885
+   > gas used:            36065646 (0x226516e)
+   > gas price:           0.017567108 gwei
+   > value sent:          0 ETH
+   > total cost:          0.000633569098371768 ETH
+
+logic address:0xdE221cFF546eDD0469f1BED8DA07361812456861
+impl address:0xdE221cFF546eDD0469f1BED8DA07361812456861
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:     0.000633569098371768 ETH
+
+
+Summary
+=======
+> Total deployments:   1
+> Final cost:          0.000633569098371768 ETH
+```
