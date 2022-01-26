@@ -1,4 +1,7 @@
 # Link
+## Admin
+[logic](https://testnet.arbiscan.io/address/0x00551f424BD3426A1B15eb1Ea4680cc2bf7E9D76)
+
 ## MetricsFactory
 [proxy](https://testnet.arbiscan.io/address/0x650663aD898A018cca44Ac224Be2286D14B7421d)<br>
 [logic](https://testnet.arbiscan.io/address/0x0a1997c769f54b3f81ad80d6851ae56f5735f6b2)
