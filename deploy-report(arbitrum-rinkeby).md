@@ -8,7 +8,7 @@
 
 ## PropertyFactory
 [proxy](https://testnet.arbiscan.io/address/0x66446E01c5a2fdA8FC5Af640a12E66c078903487)<br>
-[logic](https://testnet.arbiscan.io/address/0x9d8d4d9224a5d612e64dd62df5d28d375466759f)
+[logic](https://testnet.arbiscan.io/address/0xdE221cFF546eDD0469f1BED8DA07361812456861)
 
 ## GitHub market
 [market](https://testnet.arbiscan.io/address/0xeb85170bce4ea8a9ca0fb5b6620ab74ef111a50c)<br>
