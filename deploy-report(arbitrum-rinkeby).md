@@ -2,6 +2,9 @@
 ## Admin
 [logic](https://testnet.arbiscan.io/address/0x00551f424BD3426A1B15eb1Ea4680cc2bf7E9D76)
 
+## DevArbitrum
+[proxy](https://testnet.arbiscan.io/address/0xc28BBE3B5ec1b06FDe258864f12c1577DaDFadDC)
+
 ## Lockup
 [proxy](https://testnet.arbiscan.io/address/0x4944CA0423f42DF7c77ad8Cd53F30f31A097F4fa)
 
