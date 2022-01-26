@@ -14,6 +14,9 @@
 ## PropertyFactory
 [proxy](https://testnet.arbiscan.io/address/0x66446E01c5a2fdA8FC5Af640a12E66c078903487)
 
+## STokensManager
+[proxy](https://testnet.arbiscan.io/address/0xe45d65c6d6aA3e2a4c8aAcc0C8153778663fe794)
+
 ## GitHub market
 [market](https://testnet.arbiscan.io/address/0xeb85170bce4ea8a9ca0fb5b6620ab74ef111a50c)<br>
 [behavior proxy](https://testnet.arbiscan.io/address/0x377B7d9C2DA6eD293EA62d2bCdA1cF54009751F8)<br>
