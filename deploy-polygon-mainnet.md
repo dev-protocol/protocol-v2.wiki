@@ -4,57 +4,43 @@
 
 ## AddressRegistry
 [proxy](https://polygonscan.com/address/0xbeF4DeEA3AE863739Bd402E025c749536f491ffa)
-[logic](https://polygonscan.com/address/0x0a15Ccf5E6029AaAeBc5F01b09d3C240Dc56c5f9)
 
 ## Dev
 [proxy](https://polygonscan.com/address/0xA5577D1cec2583058A6Bd6d5DEAC44797c205701)
-[logic](https://polygonscan.com/address/0x4B1dbc880574D36772E5e138C0ed7718Fe323BD2)
 
 ## DevBridge
 [proxy](https://polygonscan.com/address/0xbB4b509f08DA1Ee4Bc0D1CD1098a995D4FEC392D)
-[logic](https://polygonscan.com/address/0x5862Fb8C0D66310a836914dd1F164f28e5382845)
 
 ## Lockup
 [proxy](https://polygonscan.com/address/0x42767B12d3f07bE0D951a64eE6573B40Ff165C4e)
-[logic](https://polygonscan.com/address/0x3590f2DF8185C6E257E7e9c8e87530971dfa231d　　)
 
 ## MarketFactory
 [proxy](https://polygonscan.com/address/0xEA518Ab9551d3cD9Ec4C74df1fa6946B18212178)
-[logic](https://polygonscan.com/address/0xb3bBc4D13603B5696f5A257F5c6eAAD62EA39695)
 
 ## MetricsFactory
 [proxy](https://polygonscan.com/address/0xD18f2eB75cE3a6A35586115b2f2c63d907536CDE)
-[logic](https://polygonscan.com/address/0x7a0A799183ce22d36eFEA02eB57f07554Ca9B5E3)
 
 ## PolicyFactory
 [proxy](https://polygonscan.com/address/0xD42c04179410a38BE95737e663480a7CC42B9C05)
-[logic](https://polygonscan.com/address/0xE9f180729623a315837A22D2F591d11CF38712A9)
 
 ## PropertyFactory
 [proxy](https://polygonscan.com/address/0x8bB6a34afBD34663cEeEFA697918c647Da22a352)
-[logic](https://polygonscan.com/address/0x05E90FC5E5F006936042aeD661b648e7bc5dD761)
 
 ## STokensManager
 [proxy](https://polygonscan.com/address/0x89904De861CDEd2567695271A511B3556659FfA2)
-[logic](https://polygonscan.com/address/0xB557944fA1b38FA1b65516024E990c3Fd911eA87)
 
 ## Withdraw
 [proxy](https://polygonscan.com/address/0x60d1743fc6791aEDB833E4aED604eccb9EC838DE)
-[logic](https://polygonscan.com/address/0xa973f7Cf0Af9b123F869d4b1A0d18dE0a9FbB973)
 
 ## Policy1
 [logic](https://polygonscan.com/address/0x7ac4EfeC465313C40A1294111aF88863eb7D3797)
 
 ## Treasury
 [proxy](https://polygonscan.com/address/0xc5AdB8af7C63b717b4847a3AA8Bbe5135340355A)
-[logic](https://polygonscan.com/address/0xdfC28779E749ED2a7fa4b9A6348B41a279f5D646)
 
 ## GitHubMarket
 [market](https://polygonscan.com/address/0xa7d0a25cb2378c935ff94863c8614367b9e85ed8)
-
 [behavior proxy](https://polygonscan.com/address/0x2445C5a8939d3563A29E8E5E8dc11f2BF02Ea374)
-
-[behavior logic](https://polygonscan.com/address/0x1cC524a0D9E899faE929F578d09dDd33E93aD4ab)
 
 
 # deploy log
@@ -1044,4 +1030,45 @@ Summary
 
 
 Done in 48.41s.
+
+Starting migrations...
+======================
+> Network name:    'polygon_mainnet'
+> Network id:      137
+> Block gas limit: 30000000 (0x1c9c380)
+
+
+1_update-property-factory.js
+============================
+admin address:0xa3de020256816b3E2C18Fdc3e849Eed4c5e93C62
+property factory proxy address:0x8bB6a34afBD34663cEeEFA697918c647Da22a352
+
+   Deploying 'PropertyFactory'
+   ---------------------------
+   > transaction hash:    0xf50e49f59ea0ffbf6e6693bd00f9b9bb3b326d7252029e0f92573de880c675a5
+   > Blocks: 5            Seconds: 9
+   > contract address:    0x5cAf454Ba92e6F2c929DF14667Ee360eD9fD5b26
+   > block number:        24251826
+   > block timestamp:     1643343686
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             210.797591106727999025
+   > gas used:            2342538 (0x23be8a)
+   > gas price:           30.069998502 gwei
+   > value sent:          0 ETH
+   > total cost:          0.070440114150878076 ETH
+
+   Pausing for 2 confirmations...
+   ------------------------------
+   > confirmation number: 2 (block: 24251830)
+logic address:0x5cAf454Ba92e6F2c929DF14667Ee360eD9fD5b26
+impl address:0x5cAf454Ba92e6F2c929DF14667Ee360eD9fD5b26
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:     0.070440114150878076 ETH
+
+
+Summary
+=======
+> Total deployments:   1
+> Final cost:          0.070440114150878076 ETH
 ```
