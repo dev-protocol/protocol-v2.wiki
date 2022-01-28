@@ -854,3 +854,44 @@ Summary
 > Total deployments:   1
 > Final cost:          0.1694474418 ETH
 ```
+
+update property factory
+```
+Starting migrations...
+======================
+> Network name:    'arbitrum_mainnet'
+> Network id:      42161
+> Block gas limit: 199914720 (0xbea74e0)
+
+
+1_update-property-factory.js
+============================
+admin address:0xa3de020256816b3E2C18Fdc3e849Eed4c5e93C62
+property factory proxy address:0xa4C8A1E3012E8fBE21f2936DEab6dD50A0A05774
+
+   Deploying 'PropertyFactory'
+   ---------------------------
+   > transaction hash:    0x89315c3bc57bdf19efdc55fd89fd777fb284e013a98651c450359b28670d8d8e
+   > Blocks: 0            Seconds: 5
+   > contract address:    0x509B21245e3bECe664C79Fde7Aad36d82442B7c2
+   > block number:        5158000
+   > block timestamp:     1643343944
+   > account:             0x1dCb85efEa6A3FB528d19B9174E88ee35BfF540a
+   > balance:             2.145479552831387521
+   > gas used:            36059253 (0x2263875)
+   > gas price:           1.4 gwei
+   > value sent:          0 ETH
+   > total cost:          0.0504829542 ETH
+
+logic address:0x509B21245e3bECe664C79Fde7Aad36d82442B7c2
+impl address:0x509B21245e3bECe664C79Fde7Aad36d82442B7c2
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:        0.0504829542 ETH
+
+
+Summary
+=======
+> Total deployments:   1
+> Final cost:          0.0504829542 ETH
+```
