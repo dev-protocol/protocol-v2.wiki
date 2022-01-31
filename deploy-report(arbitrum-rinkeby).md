@@ -11,6 +11,9 @@
 ## MetricsFactory
 [proxy](https://testnet.arbiscan.io/address/0x650663aD898A018cca44Ac224Be2286D14B7421d)
 
+## marketFactory
+[proxy](https://testnet.arbiscan.io/address/0x6EA7a231dc747fBEf931639B15908625f31287bf)
+
 ## PropertyFactory
 [proxy](https://testnet.arbiscan.io/address/0x66446E01c5a2fdA8FC5Af640a12E66c078903487)
 
