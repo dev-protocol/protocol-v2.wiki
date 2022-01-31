@@ -2,6 +2,9 @@
 ## Admin
 [logic](https://arbiscan.io/address/0xa3de020256816b3E2C18Fdc3e849Eed4c5e93C62)
 
+## MarketFactory
+[proxy](https://arbiscan.io/address/0xaF490bA3EaFf9495f01407EC22027bD90eaFABb1)
+
 ## PropertyFactory
 [proxy](https://arbiscan.io/address/0xa4C8A1E3012E8fBE21f2936DEab6dD50A0A05774)
 
