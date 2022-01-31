@@ -50,6 +50,7 @@
 [logic](https://mumbai.polygonscan.com/address/0x2c7521a183cbda03ab8ee30cd81ebb6f585345ca)
 
 ## YouTubeMarket
+[market](https://mumbai.polygonscan.com/address/0x7c7cdc82b195d4dcf9a789bd14cd1c73232025a8)
 [proxy](https://mumbai.polygonscan.com/address/0x11DaCce8DBfe4c34e5e243FA9a8b12228424d4Bb)
 [logic](https://mumbai.polygonscan.com/address/0xD75D4720fB390cbC9aEaF9Fd94F29d7Bf99a4a89)
 
