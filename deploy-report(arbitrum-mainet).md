@@ -10,7 +10,7 @@
 
 ## [GitHab Market](https://arbiscan.io/address/0x84b9e407e2Ee76A641b45d007bBFd9e60a13FF7d)
 
-# DevAdmin
+# log
 
 ```
 Starting migrations...
@@ -48,8 +48,6 @@ Summary
 > Total deployments:   1
 > Final cost:          0.0446696292 ETH
 ```
-
-# AddressRegistry
 
 ```
 Starting migrations...
@@ -105,8 +103,6 @@ Summary
 > Total deployments:   2
 > Final cost:          0.0537902834 ETH
 ```
-
-# DevArbitrum
 ```
 Starting migrations...
 ======================
@@ -164,7 +160,6 @@ Summary
 > Final cost:          0.109658647 ETH
 ```
 
-# DevBridge
 ```
 Starting migrations...
 ======================
@@ -222,7 +217,6 @@ Summary
 > Final cost:          0.0526943732 ETH
 ```
 
-# Lockup
 ```
 Starting migrations...
 ======================
@@ -280,7 +274,6 @@ Summary
 > Final cost:          0.130655448 ETH
 ```
 
-# MarketFactory
 ```
 Starting migrations...
 ======================
@@ -338,7 +331,6 @@ Summary
 > Final cost:          0.1247743266 ETH
 ```
 
-# MetricsFactory
 ```
 Starting migrations...
 ======================
@@ -396,7 +388,6 @@ Summary
 > Final cost:          0.0567063742 ETH
 ```
 
-# PolicyFactroy
 ```
 Starting migrations...
 ======================
@@ -454,7 +445,6 @@ Summary
 > Final cost:          0.0450850246 ETH
 ```
 
-# PropertyFactory
 ```
 Starting migrations...
 ======================
@@ -512,7 +502,6 @@ Summary
 > Final cost:          0.1237361398 ETH
 ```
 
-# STokenManager
 ```
 Starting migrations...
 ======================
@@ -570,7 +559,6 @@ Summary
 > Final cost:          0.1655753022 ETH
 ```
 
-# Withdraw
 ```
 Starting migrations...
 ======================
@@ -628,7 +616,6 @@ Summary
 > Final cost:          0.0689729222 ETH
 ```
 
-# capSetter
 ```
 Starting migrations...
 ======================
@@ -652,7 +639,6 @@ Summary
 > Final cost:          0 undefined
 ```
 
-# Policy
 ```
 Starting migrations...
 ======================
@@ -709,7 +695,6 @@ Summary
 > Final cost:          0 undefined
 ```
 
-# grant
 ```
 Starting migrations...
 ======================
@@ -733,32 +718,28 @@ Summary
 > Final cost:          0 undefined
 ```
 
-# market
 ```
 github market deployed to: 0x464c0Abb33536cce871c63484c28e2630A889232
 market proxy deployed to: 0xE642B3a60F6Ef0e6dACF2388725eb487059E7739
 ```
 
-# add role to market
 ```
 market behavior address:0xE642B3a60F6Ef0e6dACF2388725eb487059E7739
 khaos role:0x444c7f054ec2957114a8613d64ee9711a6b32ee2f08f102fcabfd7a79484c411
 result: true
 ```
 
-# githubmarket create
 ```
 Created GitHub Market: 0x84b9e407e2Ee76A641b45d007bBFd9e60a13FF7d
 ```
 
-# Treasury
 ```
 Compilation finished successfully
 logic address:0x2445C5a8939d3563A29E8E5E8dc11f2BF02Ea374
 proxy address:0x63edE585791FaCBA27d220901f08A55Df8002FE8
 ```
 
-# redeploy MarketFactory
+
 ```
 Starting migrations...
 ======================
@@ -817,7 +798,6 @@ Summary
 > Final cost:          0.1568750848 ETH
 ```
 
-s token manager update
 ```
 Starting migrations...
 ======================
@@ -858,7 +838,6 @@ Summary
 > Final cost:          0.1694474418 ETH
 ```
 
-update property factory
 ```
 Starting migrations...
 ======================
@@ -897,4 +876,9 @@ Summary
 =======
 > Total deployments:   1
 > Final cost:          0.0504829542 ETH
+```
+```
+youtube market v2 deployed to: 0x07e9c29b20bDc526aC7C53a17787EEC086fd30c5
+market v2 proxy deployed to: 0x26f3DC14C3B87925cb518c55D9D8968B24Be0FE4
+market proxy v2 khaosRole is attached to: 0xc9f64eC1AADdD00ddf68fcDe85397d5C29197C95
 ```
