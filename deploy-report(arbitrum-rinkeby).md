@@ -520,6 +520,7 @@ finished to initialize
    > Total cost:      0.001001572156 ETH
 ```
 
+# grant
 ```
 taniguchieinoMacBook-Pro:protocol-l2 taniguchiakira$ npx truffle migrate --network arbitrum_testnet
 
