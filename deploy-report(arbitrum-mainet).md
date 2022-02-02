@@ -9,7 +9,7 @@
 [proxy](https://arbiscan.io/address/0xa4C8A1E3012E8fBE21f2936DEab6dD50A0A05774)
 
 ## GitHab Market
-[market](https://arbiscan.io/address/0x84b9e407e2Ee76A641b45d007bBFd9e60a13FF7d)
+[market](https://arbiscan.io/address/0x84b9e407e2Ee76A641b45d007bBFd9e60a13FF7d)<br>
 [behavior proxy](https://arbiscan.io/address/0xE642B3a60F6Ef0e6dACF2388725eb487059E7739)
 
 ## YoutubeMarket
