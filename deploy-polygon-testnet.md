@@ -891,3 +891,11 @@ youtube market v2 deployed to: 0xD75D4720fB390cbC9aEaF9Fd94F29d7Bf99a4a89
 market v2 proxy deployed to: 0x11DaCce8DBfe4c34e5e243FA9a8b12228424d4Bb
 market proxy v2 khaosRole is attached to: 0x2A655dd352c98260639726E60a04Ed804A0B790A
 ```
+
+```
+$ npx hardhat run scripts/deploy-discord-market-v2.ts  --network polygonMumbai
+No need to generate any newer typings.
+discord market v2 deployed to: 0x15769F7f843fe609fbD65A6bAA20d61622d13861
+market v2 proxy deployed to: 0x18664CD5dFF515Da2304c80E4c9216e873A4C96E
+market proxy v2 khaosRole is attached to: 0x2A655dd352c98260639726E60a04Ed804A0B790A
+```
