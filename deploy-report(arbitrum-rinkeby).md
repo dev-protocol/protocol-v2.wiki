@@ -828,3 +828,9 @@ Summary
 > Total deployments:   1
 > Final cost:          0.000633569098371768 ETH
 ```
+```
+$ npx hardhat run scripts/deploy-discord-market-v2.ts  --network arbitrumRinkebyNo need to generate any newer typings.
+discord market v2 deployed to: 0xe0A3dfb1eD0DA2e201cb497ce71F283f8C0065Fa
+market v2 proxy deployed to: 0x78D3dA4dAFB2c51C0Ee7e598C871ce4d73cF728e
+market proxy v2 khaosRole is attached to: 0x913404b5d02E9F685D793f23FD8774312668CE1B
+```
