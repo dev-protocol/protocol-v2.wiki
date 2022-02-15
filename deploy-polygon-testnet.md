@@ -55,6 +55,7 @@
 [logic](https://mumbai.polygonscan.com/address/0xD75D4720fB390cbC9aEaF9Fd94F29d7Bf99a4a89)
 
 ## DiscordMarket
+[market](https://mumbai.polygonscan.com/address/0xb5a7cfb9f495de44e58177990dac004b84e7c501)
 [proxy](https://mumbai.polygonscan.com/address/0x18664CD5dFF515Da2304c80E4c9216e873A4C96E)
 
 ## Treasury
