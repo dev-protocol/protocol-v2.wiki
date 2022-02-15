@@ -28,7 +28,11 @@
 ## Youtube market
 [market](https://testnet.arbiscan.io/address/0x53f8A1DEe0aF272d995aF1e206116172c00f2eb4)<br>
 [behavior proxy](https://testnet.arbiscan.io/address/0x9bCb3F85b0b01968F5e0100652a53958c8558452)<br>
-[behavior logic](https://testnet.arbiscan.io/address/0xAd3d7435b43cd1cc7a469AF2ae6Da22f23419F88)
+
+## Discord market
+[behavior proxy](https://testnet.arbiscan.io/address/0x78D3dA4dAFB2c51C0Ee7e598C871ce4d73cF728e)<br>
+
+
 
 
 # Admin
