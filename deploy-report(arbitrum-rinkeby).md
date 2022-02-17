@@ -5,6 +5,9 @@
 ## DevArbitrum
 [proxy](https://testnet.arbiscan.io/address/0xc28BBE3B5ec1b06FDe258864f12c1577DaDFadDC)
 
+## AddressRegistry
+[proxy](https://testnet.arbiscan.io/address/0x519d5e729fbE6B3e4607260413Fb684759612465)
+
 ## Lockup
 [proxy](https://testnet.arbiscan.io/address/0x4944CA0423f42DF7c77ad8Cd53F30f31A097F4fa)
 
