@@ -17,7 +17,7 @@
 [behavior proxy](https://arbiscan.io/address/0x26f3DC14C3B87925cb518c55D9D8968B24Be0FE4)<br>
 
 ## DiscordMarket
-[market](https://arbiscan.io/address/0xCb817c0B688ae7eD95D6688fe6a7B0E2e76a7c8F)<br>
+[market](https://arbiscan.io/address/0x0f02e7c1bc8769B56B20E03d2Fe277b42194C260)<br>
 [behavior proxy](https://arbiscan.io/address/0xFAd92AB19dcde96d63ae720eB0DFF2dd485C65AC)<br>
 
 # log
