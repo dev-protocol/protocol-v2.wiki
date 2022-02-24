@@ -33,7 +33,7 @@
 [behavior proxy](https://testnet.arbiscan.io/address/0x9bCb3F85b0b01968F5e0100652a53958c8558452)<br>
 
 ## Discord market
-[market](https://testnet.arbiscan.io/address/0x0f02e7c1bc8769B56B20E03d2Fe277b42194C260)
+[market](https://testnet.arbiscan.io/address/0xc3af4341f71efd7f74523d4cd9ed87f36ed75a99)
 [behavior proxy](https://testnet.arbiscan.io/address/0x78D3dA4dAFB2c51C0Ee7e598C871ce4d73cF728e)<br>
 
 
