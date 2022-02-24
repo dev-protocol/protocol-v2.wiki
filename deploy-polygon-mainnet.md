@@ -44,6 +44,10 @@
 
 ## YoutubeMarket
 [market](https://polygonscan.com/address/0xfe607787e14a90a320cdfc05710b382380b4fd12)<br>
+[behavior proxy](https://polygonscan.com/address/0xBa4Ba49CeF141A1469F92Ff8f10541487cf85e15#code)
+
+## DiscordMarket
+[market](https://polygonscan.com/address/0x75b2C22E5f1EF64814D574caa9c4506Eba268502)<br>
 [behavior proxy](https://polygonscan.com/address/0xaeb8ce03eb55a8fc0bab96898df4a0c5e11dbeec#code)
 
 # deploy log
