@@ -16,6 +16,9 @@
 [market](https://arbiscan.io/address/0x61999A2F3f403957315255D08A969602f19F2Dcf)<br>
 [behavior proxy](https://arbiscan.io/address/0x26f3DC14C3B87925cb518c55D9D8968B24Be0FE4)<br>
 
+## DiscordMarket
+[market](https://arbiscan.io/address/0xCb817c0B688ae7eD95D6688fe6a7B0E2e76a7c8F)<br>
+[behavior proxy](https://arbiscan.io/address/0xFAd92AB19dcde96d63ae720eB0DFF2dd485C65AC)<br>
 
 # log
 
@@ -887,5 +890,10 @@ Summary
 ```
 youtube market v2 deployed to: 0x07e9c29b20bDc526aC7C53a17787EEC086fd30c5
 market v2 proxy deployed to: 0x26f3DC14C3B87925cb518c55D9D8968B24Be0FE4
+market proxy v2 khaosRole is attached to: 0xc9f64eC1AADdD00ddf68fcDe85397d5C29197C95
+```
+```
+discord market v2 deployed to: 0xCb817c0B688ae7eD95D6688fe6a7B0E2e76a7c8F
+market v2 proxy deployed to: 0xFAd92AB19dcde96d63ae720eB0DFF2dd485C65AC
 market proxy v2 khaosRole is attached to: 0xc9f64eC1AADdD00ddf68fcDe85397d5C29197C95
 ```
